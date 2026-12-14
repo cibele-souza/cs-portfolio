@@ -24,7 +24,9 @@ export const content = {
       },
    },
    home: {
-      title: 'Cibele Souza | Développeuse web',
+      title: 'Cibele Souza | Solutions numériques simples',
+      metaDescription:
+         'Ingénieure devenue développeuse, je crée des solutions numériques simples pour les indépendants, les petites entreprises et les particuliers.',
       hero: {
          photoAlt: 'Portrait de Cibele Souza',
          intro: 'Ingénieure devenue développeuse, je crée des solutions numériques qui simplifient l’organisation des indépendants et des petites entreprises, et le quotidien des particuliers.',
@@ -47,7 +49,7 @@ export const content = {
             steps: [
                'Métier précédent 1',
                'Métier précédent 2',
-               'Développeuse web',
+               'Ingénieure développeuse',
             ],
             summary:
                'Ce que mon expérience apporte à votre projet (texte à venir).',
