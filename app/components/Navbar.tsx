@@ -2,7 +2,8 @@ import { Link } from 'react-router';
 import { content } from '~/data/content.fr';
 
 export function Navbar() {
-   const { name, ariaLabel, links } = content.navbar;
+   const { ariaLabel, links } = content.layout.navbar;
+   const name = content.siteName;
 
    return (
       <header className="sticky top-0 z-10 border-b border-secondary bg-background">
