@@ -82,5 +82,12 @@ export const content = {
    },
    projectPage: {
       backLink: 'Retour aux projets',
+      demoLabel: 'Démonstration',
+      objectiveTitle: 'Objectif',
+      solutionTitle: 'Réalisation',
+      highlightsTitle: 'Points clés',
+      technologiesTitle: 'Technologies',
+      siteLink: 'Visiter le site',
+      githubLink: 'Voir le code sur GitHub',
    },
 };
