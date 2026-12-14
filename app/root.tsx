@@ -12,6 +12,8 @@ import '@fontsource-variable/fraunces';
 import '@fontsource-variable/noto-sans';
 import './app.css';
 
+import { Navbar } from '~/components/Navbar';
+
 export function Layout({ children }: { children: React.ReactNode }) {
    return (
       <html lang="fr">
@@ -25,6 +27,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Links />
          </head>
          <body>
+            <Navbar />
             {children}
             <ScrollRestoration />
             <Scripts />
