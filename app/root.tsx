@@ -13,6 +13,7 @@ import '@fontsource-variable/noto-sans';
 import './app.css';
 
 import { Navbar } from '~/components/Navbar';
+import { Footer } from '~/components/Footer';
 
 export function Layout({ children }: { children: React.ReactNode }) {
    return (
@@ -26,9 +27,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Meta />
             <Links />
          </head>
-         <body>
+         <body className="flex min-h-dvh flex-col">
             <Navbar />
-            {children}
+            <div className="flex-1">{children}</div>
+            <Footer />
             <ScrollRestoration />
             <Scripts />
          </body>

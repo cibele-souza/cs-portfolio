@@ -8,4 +8,12 @@ export const content = {
          { label: 'Me contacter', href: '/#contact' },
       ],
    },
+   social: [
+      {
+         id: 'linkedin' as const,
+         label: 'LinkedIn',
+         href: 'https://www.linkedin.com/',
+      }, // placeholder
+      { id: 'github' as const, label: 'GitHub', href: 'https://github.com/' }, // placeholder
+   ],
 };
