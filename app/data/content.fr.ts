@@ -8,6 +8,9 @@ export const content = {
          { label: 'Me contacter', href: '/#contact' },
       ],
    },
+   home: {
+      title: 'Cibele Souza | Développeuse web',
+   },
    social: [
       {
          id: 'linkedin' as const,
