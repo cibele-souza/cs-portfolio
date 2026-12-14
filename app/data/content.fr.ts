@@ -16,4 +16,7 @@ export const content = {
       }, // placeholder
       { id: 'github' as const, label: 'GitHub', href: 'https://github.com/' }, // placeholder
    ],
+   project: {
+      backLink: 'Retour aux projets',
+   },
 };
