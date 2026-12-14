@@ -1,5 +1,6 @@
 export const content = {
    siteName: 'Cibele Souza',
+   email: 'contact@example.com', // placeholder
    social: [
       {
          id: 'linkedin' as const,
@@ -24,6 +25,60 @@ export const content = {
    },
    home: {
       title: 'Cibele Souza | Développeuse web',
+      hero: {
+         photoAlt: 'Portrait de Cibele Souza',
+         intro: 'Ingénieure devenue développeuse, je crée des solutions numériques qui simplifient l’organisation des indépendants et des petites entreprises, et le quotidien des particuliers.',
+         projectsButton: { label: 'Voir mes projets', href: '/#projets' },
+         emailButtonLabel: 'M’écrire',
+      },
+      projects: {
+         title: 'Projets',
+         intro: 'Chaque projet part d’un besoin concret. En voici quelques-uns.',
+      },
+      about: {
+         title: 'Qui suis-je',
+         approach: [
+            'Je commence par vous écouter pour comprendre votre activité et ce qui vous prend du temps.',
+            'Je vous propose ensuite une solution simple, que nous validons ensemble avant de la construire.',
+            'Je vous explique chaque étape avec des mots clairs.',
+         ],
+         journey: {
+            title: 'Parcours',
+            steps: [
+               'Métier précédent 1',
+               'Métier précédent 2',
+               'Développeuse web',
+            ],
+            summary:
+               'Ce que mon expérience apporte à votre projet (texte à venir).',
+            education: {
+               title: 'Formation',
+               items: ['Diplôme ou formation 1', 'Diplôme ou formation 2'],
+            },
+         },
+         skills: {
+            title: 'Compétences',
+            groups: [
+               {
+                  title: 'Créer votre solution',
+                  items: ['HTML', 'CSS', 'React', 'TypeScript'],
+               },
+               {
+                  title: 'Préparer son apparence',
+                  items: ['Figma'],
+               },
+               {
+                  title: 'Mener le projet',
+                  items: ['Gestion de projet', 'Git'],
+               },
+            ],
+         },
+      },
+      contact: {
+         title: 'Me contacter',
+         intro: 'Vous avez un projet ou une question ? Écrivez-moi, je serai ravie d’en discuter avec vous.',
+         cv: { label: 'Télécharger mon CV', href: '/cv-cibele-souza.pdf' },
+      },
    },
    projectPage: {
       backLink: 'Retour aux projets',
