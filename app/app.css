@@ -14,6 +14,19 @@
    --color-accent: #8a95a9;
 }
 
+/* Offset for anchor links: sticky Navbar height (~3.8rem) + breathing room.
+   Update this value if the Navbar height changes. */
+html {
+   scroll-padding-top: 5rem;
+}
+
+/* Smooth scrolling, only for visitors who haven't asked for reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+   html {
+      scroll-behavior: smooth;
+   }
+}
+
 @layer base {
    html {
       color-scheme: light;
