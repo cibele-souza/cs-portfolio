@@ -12,12 +12,76 @@
    --color-primary: #9b627e;
    --color-secondary: #afc4bc;
    --color-accent: #8a95a9;
+   --color-muted: #696467; /* foreground at 70%: 5.62:1 on background */
+   --color-primary-hover: #8a5971; /* primary + 15% foreground: 5.60:1 with white text */
+   --color-tint: #f5f2f6; /* light hover fill for outlined buttons: 13.84:1 with foreground */
+
+   /* Site column width: default, and wide screens (from 2xl) */
+   --container-site: 72rem;
+   --container-site-wide: 86rem;
 }
 
-/* Offset for anchor links: sticky Navbar height (~3.8rem) + breathing room.
+/* The site's centred column, used by Container, Navbar and Footer.
+   Change the widths in @theme above and the whole site follows. */
+@utility site-column {
+   margin-inline: auto;
+   max-width: var(--container-site);
+   padding-inline: 1.5rem; /* same as px-6 */
+
+   /* 96rem = Tailwind's 2xl breakpoint */
+   @media (width >= 96rem) {
+      max-width: var(--container-site-wide);
+   }
+}
+
+/* Shared shape of all buttons. Always used with a variant below,
+   e.g. class="btn btn-primary" */
+@utility btn {
+   display: inline-block;
+   padding: 0.625rem 1.25rem;
+   border: 1px solid transparent;
+   border-radius: 0.375rem;
+   font-weight: 500;
+   text-decoration: none;
+}
+
+/* Main action: one per view */
+@utility btn-primary {
+   background-color: var(--color-primary);
+   color: var(--color-white);
+
+   &:hover {
+      background-color: var(--color-primary-hover);
+   }
+}
+
+/* Secondary action: outlined */
+@utility btn-secondary {
+   border-color: var(--color-foreground);
+   color: var(--color-foreground);
+
+   &:hover {
+      background-color: var(--color-tint);
+   }
+}
+
+/* Text link: email, LinkedIn, GitHub, CV */
+@utility link-text {
+   color: var(--color-primary);
+   text-decoration: underline;
+   text-underline-offset: 4px;
+
+   &:hover {
+      color: var(--color-primary-hover);
+      text-decoration-thickness: 2px;
+   }
+}
+
+/* Offset for anchor links = sticky Navbar height (~3.8rem, rounded up).
+   No extra gap here: each section has its own top padding.
    Update this value if the Navbar height changes. */
 html {
-   scroll-padding-top: 5rem;
+   scroll-padding-top: 4rem;
 }
 
 /* Smooth scrolling, only for visitors who haven't asked for reduced motion */
@@ -43,5 +107,29 @@ html {
    h5,
    h6 {
       font-family: var(--font-heading);
+   }
+
+   /* Heading sizes: mobile first, larger from md (768px).
+      Space below each heading grows with its size. */
+   h1 {
+      @apply text-3xl md:text-4xl; /* 30px / 36px */
+   }
+
+   h2 {
+      @apply mb-8 text-2xl md:text-3xl; /* 24px / 30px, 32px below */
+   }
+
+   h3 {
+      @apply mb-4 text-xl; /* 20px, 16px below */
+   }
+
+   h4 {
+      @apply mb-2 text-base font-semibold; /* 16px, 8px below */
+   }
+
+   /* Keyboard focus ring for every focusable element */
+   :focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
    }
 }

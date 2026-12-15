@@ -9,7 +9,7 @@ export function Navbar() {
       <header className="sticky top-0 z-10 border-b border-secondary bg-background">
          <nav
             aria-label={ariaLabel}
-            className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-6 py-4"
+            className="site-column flex flex-wrap items-center justify-between gap-4 py-4"
          >
             <Link to="/" className="font-heading text-xl hover:text-primary">
                {name}

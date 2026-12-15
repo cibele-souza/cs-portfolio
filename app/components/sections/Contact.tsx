@@ -1,11 +1,11 @@
 import { content } from '~/data/content.fr';
+import { Section } from '../Section';
 
 export function Contact() {
    const { title, intro, cv } = content.home.contact;
 
    return (
-      <section id="contact" aria-labelledby="contact-title">
-         <h2 id="contact-title">{title}</h2>
+      <Section id="contact" title={title}>
          <p>{intro}</p>
          <a href={`mailto:${content.email}`}>{content.email}</a>
          {content.social.map((link) => (
@@ -22,6 +22,6 @@ export function Contact() {
          <a href={cv.href} download>
             {cv.label}
          </a>
-      </section>
+      </Section>
    );
 }

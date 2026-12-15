@@ -8,7 +8,7 @@ export function Footer() {
 
    return (
       <footer className="border-t border-secondary">
-         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-6 py-4">
+         <div className="site-column flex flex-wrap items-center justify-between gap-4 py-4">
             <p>{`© ${year} ${content.siteName}`}</p>
             <ul className="flex gap-6">
                {content.social.map((item) => {

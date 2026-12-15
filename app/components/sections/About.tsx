@@ -1,12 +1,11 @@
 import { content } from '~/data/content.fr';
+import { Section } from '~/components/Section';
 
 export function About() {
    const { title, approach, journey, skills } = content.home.about;
 
    return (
-      <section id="qui-suis-je" aria-labelledby="qui-suis-je-title">
-         <h2 id="qui-suis-je-title">{title}</h2>
-
+      <Section id="qui-suis-je" title={title}>
          {approach.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
          ))}
@@ -37,6 +36,6 @@ export function About() {
                </ul>
             </div>
          ))}
-      </section>
+      </Section>
    );
 }
